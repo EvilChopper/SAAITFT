@@ -1,3 +1,10 @@
 spring:
   application:
     name: SAAITFT
+  datasource:
+    url: jdbc:postgresql://localhost:5433/saaitft
+    username: saaitft
+    password: saaitft
+
+riot:
+  api-key: ${RIOT_API_KEY}
