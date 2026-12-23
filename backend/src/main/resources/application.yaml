@@ -7,4 +7,4 @@ spring:
     password: saaitft
 
 riot:
-  api-key: ${RIOT_API_KEY}
+  api-key: ${RIOT_API_KEY:missing-key}
