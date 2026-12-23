@@ -38,6 +38,7 @@ out/
 
 ### Secrets ###
 .env
+application-local.yml
 
 ### Frontend ###
 node_modules/
