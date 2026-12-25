@@ -6,14 +6,14 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/api/player")
 public class PlayerController {
 
-    private final RiotClient riotClient;
+    private final PlayerService playerService;
 
-    public PlayerController(RiotClient riotClient) {
-        this.riotClient = riotClient;
+    public PlayerController(PlayerService playerService) {
+        this.playerService = playerService;
     }
 
     @GetMapping("/{gameName}/{tagLine}")
     public RiotAccount getPlayer(@PathVariable String gameName, @PathVariable String tagLine) {
-        return riotClient.getAccount(gameName, tagLine);
+        return playerService.lookup(gameName, tagLine);
     }
 }
