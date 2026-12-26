@@ -1,0 +1,29 @@
+{
+  "metadata": {"data_version": "6", "match_id": "EUW1_TEST", "participants": ["puuid-1", "puuid-2"]},
+  "info": {
+    "game_datetime": 1766700000000,
+    "queue_id": 1100,
+    "tft_set_number": 16,
+    "participants": [
+      {
+        "puuid": "puuid-1", "riotIdGameName": "Winner", "riotIdTagline": "EUW",
+        "placement": 1, "level": 9, "gold_left": 3, "last_round": 36, "total_damage_to_players": 0,
+        "units": [
+          {"character_id": "TFT_UnitA", "tier": 3, "itemNames": ["TFT_Item_X", "TFT_Item_X", "TFT_Item_X"]},
+          {"character_id": "TFT_UnitB", "tier": 1, "itemNames": []},
+          {"character_id": "TFT_UnitB", "tier": 2, "itemNames": ["TFT_Item_Y"]}
+        ],
+        "traits": [
+          {"name": "TFT_TraitA", "num_units": 2, "tier_current": 1},
+          {"name": "TFT_TraitB", "num_units": 1, "tier_current": 0}
+        ]
+      },
+      {
+        "puuid": "puuid-2", "riotIdGameName": "Loser", "riotIdTagline": "EUW",
+        "placement": 8, "level": 7, "gold_left": 11, "last_round": 24, "total_damage_to_players": 0,
+        "units": [{"character_id": "TFT_UnitA", "tier": 2, "itemNames": []}],
+        "traits": [{"name": "TFT_TraitA", "num_units": 1, "tier_current": 0}]
+      }
+    ]
+  }
+}
